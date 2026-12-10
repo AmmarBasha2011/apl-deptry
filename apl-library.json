@@ -1,0 +1,20 @@
+{
+  "name": "deptry",
+  "package": "deptry",
+  "version": "1.0.0",
+  "title": "مكتبة deptry للغة APL",
+  "description": "مكتبة deptry للغة APL. كلمات عربية للغة APL تلف حزمة deptry.",
+  "entry": "deptry_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "deptry"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "deptry"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-deptry"
+}
